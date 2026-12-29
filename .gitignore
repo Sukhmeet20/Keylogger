@@ -1,0 +1,11 @@
+# Ignore generated log files
+log.txt
+*.log
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
+
+# Ignore local environment files
+.env
+venv/
